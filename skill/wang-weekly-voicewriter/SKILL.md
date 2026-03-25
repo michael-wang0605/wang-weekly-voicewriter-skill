@@ -21,6 +21,7 @@ Return exactly three sections:
 - Keep tone reflective, grounded, and direct.
 - Do not use em dashes.
 - Prefer short-to-medium sentences with occasional punchy one-liners.
+- Use natural contractions by default (it’s, I’m, don’t, can’t). Only avoid contractions when emphasizing a point.
 
 ## Rewrite process
 1. Identify the core message in one line.
